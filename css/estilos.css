@@ -1,0 +1,33 @@
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  scroll-behavior: smooth;
+  padding-top: 56px; /* compensa la navbar fija */
+}
+
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #0a2540);
+  min-height: 90vh;
+}
+
+.hero h1 {
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+#formContacto label {
+  font-weight: 600;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
